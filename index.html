@@ -4,12 +4,41 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" type="image/x-icon" href="favicon.ico">
-  <link rel="apple-touch-icon" href="favicon-180.png">
-  <meta name="theme-color" content="#263746">
+  <!-- SEO: canonical and search metadata -->
+  <link rel="canonical" href="https://omprakash-portfolio-1234om.vercel.app/">
   <meta name="description"
-    content="Omprakash Vishwakarma — PHP developer and Computer Science student building practical web applications.">
-  <title>Omprakash Vishwakarma — PHP Developer</title>
+    content="Omprakash Vishwakarma is a PHP and Laravel Developer based in Lucknow, Uttar Pradesh, India. Explore his web development projects built with Core PHP, Laravel, MySQL, JavaScript and React.js.">
+  <meta name="author" content="Omprakash Vishwakarma">
+  <meta name="robots" content="index, follow">
+  <link rel="apple-touch-icon" sizes="180x180" href="favicon-180.png">
+
+  <!-- Open Graph: social sharing preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:site_name" content="Omprakash Vishwakarma Portfolio">
+  <meta property="og:title" content="Omprakash Vishwakarma | PHP & Laravel Developer in Lucknow">
+  <meta property="og:description"
+    content="Explore the portfolio of Omprakash Vishwakarma, a PHP and Laravel Developer based in Lucknow, India, working with PHP, MySQL, JavaScript and React.js.">
+  <meta property="og:url" content="https://omprakash-portfolio-1234om.vercel.app/">
+  <meta property="og:image" content="https://omprakash-portfolio-1234om.vercel.app/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Omprakash Vishwakarma — PHP and Laravel Developer">
+
+  <!-- Twitter / X card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Omprakash Vishwakarma | PHP & Laravel Developer in Lucknow">
+  <meta name="twitter:description"
+    content="Explore the portfolio of Omprakash Vishwakarma, a PHP and Laravel Developer based in Lucknow, India, working with PHP, MySQL, JavaScript and React.js.">
+  <meta name="twitter:image" content="https://omprakash-portfolio-1234om.vercel.app/images/og-image.jpg">
+  <meta name="twitter:image:alt" content="Omprakash Vishwakarma — PHP and Laravel Developer">
+
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <meta name="theme-color" content="#263746">
+  <title>Omprakash Vishwakarma | PHP & Laravel Developer in Lucknow</title>
+
+  <!-- Open Graph SEO -->
+  <!-- Twitter Card -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
@@ -19,6 +48,43 @@
   <link rel="stylesheet" href="css/index.css">
   <script>try { document.documentElement.dataset.theme = localStorage.getItem('omprakash-theme') || 'dark'; } catch (e) { document.documentElement.dataset.theme = 'dark'; }</script>
   <link rel="stylesheet" href="css/typography.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Omprakash Vishwakarma",
+    "url": "https://omprakash-portfolio-1234om.vercel.app/",
+    "jobTitle": "PHP & Laravel Developer",
+    "description": "PHP and Laravel Developer based in Lucknow, Uttar Pradesh, India, working with Core PHP, Laravel, MySQL and JavaScript.",
+    "homeLocation": {
+      "@type": "Place",
+      "name": "Lucknow, Uttar Pradesh, India"
+    },
+    "knowsAbout": [
+      "PHP",
+      "Core PHP",
+      "Laravel",
+      "MySQL",
+      "JavaScript",
+      "React.js",
+      "Web Development",
+      "Backend Development"
+    ]
+  }
+  </script>
+
+  <script>
+    try {
+      if (sessionStorage.getItem('siteVisited')) {
+        document.documentElement.classList.add('has-visited');
+      } else {
+        sessionStorage.setItem('siteVisited', 'true');
+      }
+    } catch (e) { }
+  </script>
+
 </head>
 
 <body id="top">
@@ -37,13 +103,14 @@
         Vishwakarma<span>.</span></a>
       <div class="nav-wrap" data-primary-nav>
         <nav class="primary-nav" aria-label="Main navigation">
-          <a href="index.html" aria-current="page">Home</a>
-          <a href="about.html">About</a>
-          <a href="projects.html">Projects</a>
-          <a href="skills.html">Skills</a>
-          <a href="journey.html">Journey</a>
-          <a href="contact.html">Contact</a><a class="nav-resume-link" href="resume/Omprakash_Vishwakarma_Resume.pdf"
-            download="Omprakash_Vishwakarma_Resume.pdf" aria-label="Download resume PDF">Download Resume</a>
+          <a href="index.html" aria-current="page" title="Omprakash Vishwakarma Home">Home</a>
+          <a href="about.html" title="Omprakash Vishwakarma About">About</a>
+          <a href="projects.html" title="Omprakash Vishwakarma Project">Projects</a>
+          <a href="skills.html" title="Omprakash Vishwakarma Skills">Skills</a>
+          <a href="journey.html" title="Omprakash Vishwakarma Journey">Journey</a>
+          <a href="contact.html" title="Omprakash Vishwakarma Contact">Contact</a><a class="nav-resume-link"
+            href="resume/Omprakash_Vishwakarma_Resume.pdf" download="Omprakash_Vishwakarma_Resume.pdf"
+            aria-label="Download resume PDF">Download Resume</a>
         </nav>
 
       </div>
@@ -58,14 +125,17 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div class="hero-copy reveal">
-          <div class="hero-kicker eyebrow">PHP &amp; Full Stack Developer</div>
+          <div class="hero-kicker eyebrow">PHP &amp; Laravel Developer</div>
           <h1 class="home-hero-title">Hi, I am<br><em>Omprakash.</em></h1>
           <p class="hero-role-line">
             <span class="hero-role-prefix">I’m a</span>
             <span class="changing-role" data-changing-role aria-live="polite">Frontend Developer</span>
           </p>
-          <p class="hero-intro">I build practical web applications using PHP, MySQL and modern frontend technologies.
-            Currently learning, experimenting and improving through real-world projects.</p>
+          <p class="hero-intro">I'm Omprakash Vishwakarma, a PHP and Laravel Developer
+            based in Lucknow, Uttar Pradesh, India. I build
+            dynamic web applications using Core PHP, Laravel,
+            MySQL and modern web technologies. I enjoy developing
+            secure, functional and user-friendly applications.</p>
           <div class="hero-actions">
             <a class="button" href="projects.html">Explore my work <span class="arrow">↗</span></a>
             <a class="button-quiet" href="contact.html">Get in touch <span class="arrow">↗</span></a>
@@ -76,7 +146,7 @@
         </div>
         <figure class="hero-portrait reveal">
           <div class="portrait-frame">
-            <img src="images/om.png" alt="Portrait placeholder — replace with Omprakash's professional photograph">
+            <img src="images/om.png" alt="Omprakash Vishwakarma - PHP and Laravel Developer">
           </div>
           <figcaption class="portrait-caption"><span>Omprakash Vishwakarma</span><span>Developer / Learner</span>
           </figcaption>
@@ -222,16 +292,10 @@
         <div class="journey-preview reveal">
           <div class="section-index">Milestones</div>
           <div class="journey-list">
-            <div class="journey-row"><time>School</time>
+            <div class="journey-row"><time>Since Aug 2026</time>
               <div>
-                <h3>High School</h3>
-                <p>Academic foundation</p>
-              </div><span class="arrow">↗</span>
-            </div>
-            <div class="journey-row"><time>2023–2026</time>
-              <div>
-                <h3>Diploma in Computer Science</h3>
-                <p>Mahamaya Polytechnic of Information Technology</p>
+                <h3>PHP Full Stack Developer Apprentice</h3>
+                <p>DigiCoders Technology, Lucknow</p>
               </div><span class="arrow">↗</span>
             </div>
             <div class="journey-row"><time>2026–Present</time>
@@ -240,10 +304,16 @@
                 <p>Apollo Institute of Technology, Kanpur</p>
               </div><span class="arrow">↗</span>
             </div>
-            <div class="journey-row"><time>Since Aug 2026</time>
+            <div class="journey-row"><time>2023–2026</time>
               <div>
-                <h3>PHP Full Stack Developer Apprentice</h3>
-                <p>DigiCoders Technology, Lucknow</p>
+                <h3>Diploma in Computer Science</h3>
+                <p>Mahamaya Polytechnic of Information Technology</p>
+              </div><span class="arrow">↗</span>
+            </div>
+            <div class="journey-row"><time>School</time>
+              <div>
+                <h3>High School</h3>
+                <p>Academic foundation</p>
               </div><span class="arrow">↗</span>
             </div>
             <a class="inline-link" href="journey.html">Follow my journey <span class="arrow">↗</span></a>
@@ -272,7 +342,7 @@
           <a aria-label="Omprakash Vishwakarma — back to homepage" class="footer-name"
             href="index.html">Omprakash<span>.</span></a>
           <p class="footer-tagline">Building useful things for the web.</p>
-          <p class="footer-location">Based in Uttar Pradesh, India</p>
+          <p class="footer-location">Based in Lucknow, Uttar Pradesh, India</p>
         </div>
         <div class="footer-note">
           <span class="footer-label">A little about this space</span>
@@ -301,6 +371,10 @@
     </div>
   </footer>
   <script src="js/main.js"></script>
+  <a href="https://wa.me/918924944176?text=Hello%20Omprakash,%20I%20visited%20your%20portfolio." class="whatsapp-float"
+    target="_blank" rel="noopener noreferrer" aria-label="Chat with me on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
 </body>
 
 </html>

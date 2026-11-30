@@ -124,13 +124,20 @@
 window.addEventListener("load", function () {
   const preloader = document.getElementById("preloader");
 
-  if (preloader) {
-    setTimeout(() => {
-      preloader.classList.add("hide");
+  if (!preloader) return;
 
-      setTimeout(() => {
-        preloader.remove();
-      }, 700);
-    }, 1500);
+  // Already visited: loader should not appear again
+  if (document.documentElement.classList.contains("has-visited")) {
+    preloader.remove();
+    return;
   }
+
+  // First entry: show loader for 2.5 seconds
+  setTimeout(function () {
+    preloader.classList.add("hide");
+
+    setTimeout(function () {
+      preloader.remove();
+    }, 700);
+  }, 2500);
 });
