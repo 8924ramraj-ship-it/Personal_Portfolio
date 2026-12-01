@@ -139,5 +139,5 @@ window.addEventListener("load", function () {
     setTimeout(function () {
       preloader.remove();
     }, 700);
-  }, 2500);
+  }, 1500);
 });

@@ -400,7 +400,7 @@
   aspect-ratio: 16 / 8;
   background-image:
     linear-gradient(90deg, rgba(20, 28, 36, .78), rgba(20, 28, 36, .18)),
-    url("../images/findback-hero.png");
+    url("../images/findback-hero.webp");
   background-size: cover;
   background-position: center;
   border: 1px solid var(--line-strong);
@@ -606,13 +606,13 @@
 }
 
 .findback-equal-image {
-  background-image: url("../images/findback-hero.png");
+  background-image: url("../images/findback-hero.webp");
   background-size: cover;
   background-position: center;
 }
 
 .bookloop-equal-image {
-  background-image: url("../images/bookloop.png");
+  background-image: url("../images/bookloop.webp");
   background-size: cover;
   background-position: center;
 }
